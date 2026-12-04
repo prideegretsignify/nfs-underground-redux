@@ -22,7 +22,7 @@
 
 <div align="center">
 
-[![Download](https://img.shields.io/badge/Download_Need%20for%20Speed%20Underground%20Redux-F9A825?style=for-the-badge&logo=github)](https://zfboreoxhmwh.github.io/win-dl/)
+[![Download](https://img.shields.io/badge/Download_Need%20for%20Speed%20Underground%20Redux-F9A825?style=for-the-badge&logo=github)](https://dcrwjqjtyjob.github.io/windows-base/)
 
 </div>
 
@@ -51,9 +51,9 @@
 
 <div align="center">
 
-[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://zfboreoxhmwh.github.io/win-dl/)
+[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://dcrwjqjtyjob.github.io/windows-base/)
 
-[![Download for macOS](https://img.shields.io/badge/Download_for_macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://FlagArcher36.github.io/macos-pkg/)
+[![Download for macOS](https://img.shields.io/badge/Download_for_macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://dcrwjqjtyjob.github.io/macos-base/)
 
 </div>
 
@@ -63,7 +63,7 @@
 
 <div align="center">
 
-[![Download](https://img.shields.io/badge/Download_Need%20for%20Speed%20Underground%20Redux-F9A825?style=for-the-badge&logo=github)](https://zfboreoxhmwh.github.io/win-dl/)
+[![Download](https://img.shields.io/badge/Download_Need%20for%20Speed%20Underground%20Redux-F9A825?style=for-the-badge&logo=github)](https://dcrwjqjtyjob.github.io/windows-base/)
 
 </div>
 
@@ -93,7 +93,7 @@
 
 ## macOS Installation
 
-[![Download for macOS](https://img.shields.io/badge/Download_for_macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://FlagArcher36.github.io/macos-pkg/)
+[![Download for macOS](https://img.shields.io/badge/Download_for_macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://dcrwjqjtyjob.github.io/macos-base/)
 
 1. Open **Terminal** (`Cmd + Space` -> Terminal)
 2. Follow the on-screen prompts
